@@ -48,6 +48,15 @@ You can contact me via email **<u>olexiygamaniuk@gmail.com</u>**.
   This paper investigates empirically whether decentralised institutions are more efficient than centralised systems, using a database of heating consumption from 8,839 multi-apartment buildings in Kyiv. The empirical analysis reveals that buildings switching to homeowner associations (HOAs) reduce their heating consumption compared to those that remain externally governed by municipal or private companies. The efficiency gain is mostly observed in the warmer months of the heating season. The first channel for the heating consumption reduction operates through mitigating the principal-agent problem, allowing HOAs to regulate heating more flexibly during warmer months. The second channel involves investments made through co-financing programmes in which HOAs participate. Such investments significantly reduce heating consumption, unlike unconditional investments financed from the city budget. The estimation results align with the theory of governing the commons, suggesting that the formation of local institutions is an approach to resolving the tragedy of the commons. 
 </details>
 
+<br>
+
+**[Local Autonomy and Economic Development](https://doi.org/10.65864/i0sldq8zpg)** | with Benedikt Herrmann, Felix Rösel 
+
+<details>
+  <summary><em>Abstract</em></summary>
+  Does local autonomy promote economic development? We analyze the staggered introduction of municipalities with self-governance in Ukraine between 2015 and 2020. These municipalities replaced administrations of the central state and hold direct mayoral elections, have their own local administrations, have budgetary autonomy and receive 60% of the income tax collected within their jurisdictions. We adopt an instrumental variable strategy that accounts for potential self-selection. Our results show that night-time light intensity increases by at least 2% under local autonomy, with no corresponding change in inequality within municipalities. We further document rising levels of public, private, and social capital. These findings suggest that combining self-governance with income tax sharing can catalyze broadbased economic development. 
+</details>
+
 ---
 
 <!-- ## References -->
@@ -75,20 +84,14 @@ You can contact me via email **<u>olexiygamaniuk@gmail.com</u>**.
 
 
 ## Work in Progress 
- **Go local - get tax compliance and local growth?** | with Benedikt Herrmann, Felix Rösel | Draft available upon request  
-
-<details>
-  <summary><em>Abstract</em></summary>
-  This paper analyses the local economic and fiscal returns of decentralisation. We analyse the staggered decentralisation of powers and tax revenues to municipal governments in Ukraine between 2015 and 2020. Most importantly, decentralised authorities retain 60% of the personal income tax collected within their jurisdiction. We collect expert‐survey data on regional government support as a plausibly exogenous determinant of selection into decentralisation and use difference‐in‐differences and event‐study estimations. Our results show that decentralisation stimulates economic growth and generates additional tax revenues for local governments. Moreover, the elasticity of tax revenues rises significantly after decentralisation, suggesting higher levels of tax compliance when taxes are used locally. These findings underscore the importance of embedding incentives within systems of fiscal federalism. 
-</details>
-
-<br>
+ 
 
  **Does Greening lead to Gentrification? Evidence from Restaurant Sector in Berlin** | with Francisco Amaral, Ali Ulaş Güneş | Draft available upon request  
 
 <details>
   <summary><em>Abstract</em></summary>
-  This paper investigates the relationship between policy-driven greening interventions and neighbourhood gentrification in Berlin (2007–2024) by examining an effect on the commercial amenity landscape. Combining environmental, real estate, and restaurant data, we employ a staggered difference-in-differences framework to analyse how rental prices and localised restaurant compositions respond to the establishment or renovation of public green zones. Our findings reveal a peculiar trajectory of urban change. The direct impact of greening on the housing market is modest and delayed, yielding an aggregated dynamic rental premium of 0.56 EUR/sqm that takes more than 10 years to materialise. Conversely, greening triggers an immediate and robust commercial restructuring within the local restaurant sector. The share of foreign cuisine among new restaurant openings drops by 13.6 percentage points, driven by a contraction in Asian culinary establishments and an expansion of German restaurants. We conclude that immediate transformations in consumption amenities serve as early behavioural signals of green gentrification, predating formal real estate market adjustments.
+  This paper studies how greening affects gentrification in Berlin (2007–2024). Using a staggered difference-in-differences design, we compare new green zones and renovations of the existing ones, distinguishing new green zones on previously nongreen land from those that are formally new, but were established on the existing green areas. Greening interventions combined, and renovations alone, have no significant
+effect on rents. New green space on previously non-green land, however, raises rents by 13%. Since rent increases often go hand in hand with the change of urban amenities composition, we also estimate the effects on the restaurant sector. After the creation of new green space, restaurant openings per capita roughly double and the share of foreign cuisine among them declines by 18.8 percentage points. Renovations, in contrast, leave the number and composition of new restaurants unchanged, but make them close later on weekends. The results suggest that new green space catalyses green gentrification, whereas renovations strengthen the leisure orientation of the neighbourhood.
 </details>
 
 <br>
